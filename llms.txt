@@ -33,7 +33,8 @@ API. Certified Scrum Product Owner (CSPO). Based in Melbourne, Australia.
 - Outskill AI Accelerator (14-day intensive, hackathon capstone)
 - Outskill AI Catalyst Program (6-month practitioner program, in progress —
   RAG systems, AI agent architecture, MCP integration, voice agents)
-- Core skills: business analysis (BRD development, stakeholder management,
+- Core skills: business analysis (BRD development, user acceptance testing (UAT),
+  stakeholder workshop facilitation, stakeholder management,
   AI governance & prompt scope), Agile/Scrum, JIRA, Confluence, AEM, GCP,
   SAP ABAP, SAP ERP (implementation and roll-outs), SQL, Tableau, Power BI, RAG architecture, Anthropic API, Bolna.ai, Microsoft Copilot Studio
 
