@@ -35,7 +35,7 @@ API. Certified Scrum Product Owner (CSPO). Based in Melbourne, Australia.
   RAG systems, AI agent architecture, MCP integration, voice agents)
 - Core skills: business analysis (BRD development, stakeholder management,
   AI governance & prompt scope), Agile/Scrum, JIRA, Confluence, AEM, GCP,
-  SAP ABAP, SQL, Tableau, Power BI, RAG architecture, Anthropic API, Bolna.ai, Microsoft Copilot Studio
+  SAP ABAP, SAP ERP (implementation and roll-outs), SQL, Tableau, Power BI, RAG architecture, Anthropic API, Bolna.ai, Microsoft Copilot Studio
 
 ## Case Studies & Projects
 - [Edge IQ (CFS Edge Adviser AI) — Governing Enterprise AI Adoption](/#cfs-edge-ai):
